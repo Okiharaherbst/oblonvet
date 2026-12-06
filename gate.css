@@ -1,0 +1,10 @@
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;color:#1d2733;background:#f5f7fa}
+.gate{max-width:380px;margin:12vh auto;background:#fff;border:1px solid #d8dee6;border-radius:10px;padding:28px 30px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.gate h1{font-size:1.35rem;margin:0 0 4px;color:#0b5394}.gate p{margin:0 0 18px;color:#5b6775;font-size:.92rem}
+.gate input{width:100%;box-sizing:border-box;padding:10px 12px;font-size:1rem;border:1px solid #b9c3cf;border-radius:6px}
+.gate button{margin-top:14px;width:100%;padding:10px;font-size:1rem;border:0;border-radius:6px;background:#0b5394;color:#fff;cursor:pointer}
+.gate button[disabled]{opacity:.6;cursor:wait}.err{color:#b00020;margin-top:12px;min-height:1.2em;font-size:.92rem}
+.gate-msg{max-width:640px;margin:10vh auto;font-size:1rem;text-align:center;color:#5b6775}
+pre.gate-file{white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid #d8dee6;padding:14px;margin:16px}
+.gate-bar{padding:8px 16px;font-size:.85rem;background:#eef2f6;border-bottom:1px solid #d8dee6}
+img.gate-full{max-width:100%;display:block;margin:16px auto}
